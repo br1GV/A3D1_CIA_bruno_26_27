@@ -1,0 +1,7 @@
+﻿C:\Users\Primero\Desktop\A3D1_Bruno\CIA_Bruno\05_escalera_parametrica\t$m$p$$$\escaleras_parametricas.max
+C:\Users\Primero\Desktop\A3D1_Bruno\CIA_Bruno\05_escalera_parametrica\t$m$p$$$\MAXFILES.TXT
+C:\Users\Primero\Desktop\A3D1_Bruno\CIA_Bruno\04_render2\Textures\christmas_photo_studio_01_2k_1.png
+C:\Users\Primero\Desktop\A3D1_Bruno\CIA_Bruno\05_escalera_parametrica\05_texturas\05_escalera_UV_DefaultMaterial_Roughness.png
+C:\Users\Primero\Desktop\A3D1_Bruno\CIA_Bruno\05_escalera_parametrica\05_texturas\05_escalera_UV_DefaultMaterial_BaseColor.png
+C:\Users\Primero\Desktop\A3D1_Bruno\CIA_Bruno\05_escalera_parametrica\05_texturas\05_escalera_UV_DefaultMaterial_Metallic.png
+C:\Users\Primero\Desktop\A3D1_Bruno\CIA_Bruno\05_escalera_parametrica\05_texturas\05_escalera_UV_DefaultMaterial_Normal.png
